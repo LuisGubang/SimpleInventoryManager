@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Simple Inventory Manager</string>
+    <string name="low_stock_title">Low Stock Items</string>
+    <string name="no_low_stock_items">No low stock items right now.</string>
+    <string name="load_low_stock_failed">Failed to load low stock items: %1$s</string>
+</resources>

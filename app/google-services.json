@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "597370088292",
+    "project_id": "simple12983",
+    "storage_bucket": "simple12983.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:597370088292:android:56eb585a2eacf1adbe2871",
+        "android_client_info": {
+          "package_name": "com.example.simpleinventorymanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyehX9-gAi9ikhCnM-XxfW4rpGh1Gbfp8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
