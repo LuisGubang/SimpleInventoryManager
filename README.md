@@ -49,6 +49,7 @@ com.example.simpleinventorymanager
 ---
 
 ## 🔗 Demo / Screenshots
+![Screenshot_20260331_161254_Simple Inventory Manager](https://github.com/user-attachments/assets/d7ccd2c1-758f-4f9c-b383-e83be3887234)
 
 (Add your screenshots here)
 
@@ -56,7 +57,7 @@ com.example.simpleinventorymanager
 
 ## ⚙ Installation
 
-1. Clone the repository:
+1. Clone the repository:git clone https://github.com/LuisGubang/SimpleInventoryManager.git
 
 2. Open in Android Studio
 
