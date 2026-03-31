@@ -45,3 +45,43 @@ com.example.simpleinventorymanager
 │
 ├── res/layout
 ├── res/drawable
+
+---
+
+## 🔗 Demo / Screenshots
+
+(Add your screenshots here)
+
+---
+
+## ⚙ Installation
+
+1. Clone the repository:
+
+2. Open in Android Studio
+
+3. Connect Firebase project
+
+4. Run the app
+
+---
+
+## 📈 Future Improvements
+
+- Search and filter inventory
+- Edit/Delete items
+- Analytics dashboard
+- Improved UI animations
+
+---
+
+## 👤 Author
+
+Luis Gubang Lino  
+USIU-Africa  
+
+---
+
+## 📄 License
+
+This project is for academic purposes.
