@@ -51,6 +51,14 @@ com.example.simpleinventorymanager
 ## 🔗 Demo / Screenshots
 ![Screenshot_20260331_161254_Simple Inventory Manager](https://github.com/user-attachments/assets/d7ccd2c1-758f-4f9c-b383-e83be3887234)
 
+![Screenshot_20260331_161345_Simple Inventory Manager](https://github.com/user-attachments/assets/3be8de6d-e410-4e95-aa3d-ec4187b28dda)
+
+![Screenshot_20260331_161350_Simple Inventory Manager](https://github.com/user-attachments/assets/f1f4d8cf-8140-40ac-928a-b61df464b843)
+
+![Screenshot_20260331_161537_Simple Inventory Manager](https://github.com/user-attachments/assets/b1199756-6a9c-4321-80df-b6bd37c2b864)
+
+![Screenshot_20260331_161550_Simple Inventory Manager](https://github.com/user-attachments/assets/4985fa59-f257-413a-93c6-7aa2ac3a6701)
+
 (Add your screenshots here)
 
 ---
